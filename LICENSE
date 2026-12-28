@@ -1,0 +1,32 @@
+# GYTech PatientSim Learning Assistant — Free Public Educational License 1.0
+
+Copyright © 2026 GYTech | Digital Services Solutions. All Rights Reserved.
+
+This repository is the **FREE, PUBLIC Starter** product. Subject to these terms,
+GYTech grants you a worldwide, royalty-free, non-exclusive permission to view,
+use, copy and modify this Starter Skill for personal study, teaching or other
+non-commercial educational purposes, and to redistribute it at no charge provided
+you retain this license, copyright, attribution and all medical/safety/scope
+notices and clearly mark modified versions. You may not charge a fee or other
+consideration for access to, copies of, or a service substantially consisting of
+this Starter Skill without written permission from GYTech.
+
+You may not: remove or obscure disclaimers or authorship; use GYTech names, logos
+or other trademarks to imply endorsement or originate a competing official product;
+misrepresent the Skill or its outputs as clinically validated, accredited, a medical
+device or suitable for real-patient care; publish it under terms that remove these
+protections; or access/reconstruct any separate non-public GYTech product.
+
+This license applies only to the original Starter materials in this repository. It
+does **not** grant rights to any other GYTech product, pricing tier or proprietary
+source. Upstream GYTech PatientSim Pro remains under its own Apache-2.0 license;
+see `THIRD_PARTY_NOTICES.md` and `licenses/`.
+
+THE MATERIALS ARE PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING FITNESS FOR A PARTICULAR PURPOSE, ACCURACY OR NON-INFRINGEMENT.
+They are education/software-simulation content only, not a medical device and not
+clinically validated. No real-patient diagnosis, treatment, dosing, real shock energy,
+procedure or emergency guidance may be derived from them. GYTech is not liable for
+misuse or for any direct/indirect loss arising from use. This custom source-public
+educational license is not an OSI-approved open-source license; no legal advice or
+warranty is provided.

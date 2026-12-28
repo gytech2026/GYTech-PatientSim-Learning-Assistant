@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">PatientSim Learning Assistant — Starter</title>
+  <desc id="desc">Original GYTech PatientSim AI mark. A bright pulse trace inside a blue learning-signal disc, surrounded by a cyan orbit. Dark navy square.</desc>
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#051421"/><stop offset="1" stop-color="#0A2944"/></linearGradient>
+    <linearGradient id="blueFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#318CF8"/><stop offset="1" stop-color="#12439E"/></linearGradient>
+    <linearGradient id="cyanFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22E3EA"/><stop offset="1" stop-color="#0E9EB5"/></linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="11"/></filter>
+    <filter id="cyanGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <circle cx="256" cy="211" r="128" fill="#2474E8" opacity=".34" filter="url(#glow)"/>
+  <circle cx="256" cy="211" r="132" fill="none" stroke="#3B9CFF" stroke-width="7" stroke-dasharray="377 62" stroke-dashoffset="88" stroke-linecap="round"/>
+  <path d="M 378 162 A 132 132 0 0 1 365 284" fill="none" stroke="#22E3EA" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="378.4" cy="161.6" r="11" fill="#F4FAFF"/><circle cx="378.4" cy="161.6" r="5" fill="#22E3EA"/>
+  <circle cx="256" cy="211" r="104" fill="#22E3EA" opacity=".24" filter="url(#glow)"/>
+  <circle cx="256" cy="211" r="104" fill="url(#blueFill)" stroke="#7EEBF4" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="256" cy="211" r="93" fill="none" stroke="#F4FAFF" stroke-opacity=".16"/>
+  <polyline points="172,222 204,222 220,234 238,180 257,257 274,209 291,222 338,213" fill="none" stroke="#22E3EA" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity=".8" filter="url(#cyanGlow)"/>
+  <polyline points="172,222 204,222 220,234 238,180 257,257 274,209 291,222 338,213" fill="none" stroke="#F4FAFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="338" cy="213" r="8" fill="#22E3EA" stroke="#F4FAFF" stroke-width="2"/>
+  
+  <text x="256" y="59" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="20" letter-spacing="4.2" fill="#7EEBF4">GYTECH</text>
+  <text x="256" y="431" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="43" letter-spacing="1.1" fill="#F4FAFF">LEARNING</text>
+  <text x="256" y="469" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="16" letter-spacing="3.7" fill="#9EB8CB">STARTER</text>
+  <rect x="11" y="11" width="490" height="490" rx="96" fill="none" stroke="#3B9CFF" stroke-opacity=".42" stroke-width="1.5"/>
+
+</svg>

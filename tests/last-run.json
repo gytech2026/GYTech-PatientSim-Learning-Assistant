@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "date": "2026-12-28",
+  "repository": "GYTech-PatientSim-Learning-Assistant",
+  "productId": "GYT-PSAI-STARTER",
+  "skillName": "patientsim-learning-assistant",
+  "visibility": "public",
+  "pricing": "FREE",
+  "tests": 19,
+  "pass": 19,
+  "fail": 0,
+  "results": [
+    {
+      "name": "only one Skill: root SKILL.md present; no skills/ or .gitmodules or symlinks",
+      "status": "PASS"
+    },
+    {
+      "name": "SKILL.md frontmatter is valid minimal YAML with correct unique name",
+      "status": "PASS"
+    },
+    {
+      "name": "SKILL.md contains all required sections once and the correct product ID",
+      "status": "PASS"
+    },
+    {
+      "name": "root documentation, license, attribution, metadata and expected directories exist",
+      "status": "PASS"
+    },
+    {
+      "name": "repository root contains only files needed for this product",
+      "status": "PASS"
+    },
+    {
+      "name": "package.json is correct product metadata and test script",
+      "status": "PASS"
+    },
+    {
+      "name": "README metadata, pricing classification, visibility and own repository URL are correct",
+      "status": "PASS"
+    },
+    {
+      "name": "license wording matches free-public vs paid-private classification",
+      "status": "PASS"
+    },
+    {
+      "name": "all Markdown relative links and images resolve inside this repository",
+      "status": "PASS"
+    },
+    {
+      "name": "source and general citations are traceable; evidence classes remain present",
+      "status": "PASS"
+    },
+    {
+      "name": "mandatory medical/simulation safety, emergency, privacy and tool-control language exists",
+      "status": "PASS"
+    },
+    {
+      "name": "tier-specific scope/gating and independent design are explicit",
+      "status": "PASS"
+    },
+    {
+      "name": "generated knowledge package allow-list and manifest hashes match actual files",
+      "status": "PASS"
+    },
+    {
+      "name": "templates/rubrics counts, names, labels and non-certification language match product",
+      "status": "PASS"
+    },
+    {
+      "name": "brand assets are the single own original mark with valid 512/128 RGBA PNG and SVG source",
+      "status": "PASS"
+    },
+    {
+      "name": "no other product IDs/prices/private repo URLs leak into wrong product repository",
+      "status": "PASS"
+    },
+    {
+      "name": "common secret-signature scan is clean and no credential files are present",
+      "status": "PASS"
+    },
+    {
+      "name": "no copied upstream application code/artwork/runtime dependency or package archive is present",
+      "status": "PASS"
+    },
+    {
+      "name": "documentation makes no prohibited clinical/accreditation claims and preserves non-claims",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "tier": "Starter",
+  "productId": "GYT-PSAI-STARTER",
+  "files": [
+    {
+      "path": "bibliography.md",
+      "sha256": "76bff92b7697b63433b88594181b6ae0332b459197c07f6c7589cbabc30a9b65",
+      "source": "references/bibliography.md"
+    },
+    {
+      "path": "knowledge/product/limitations.md",
+      "sha256": "b9cd555d95a6bcfda182d5ecd4c427c95cf0cd9f431ac13c283afd1def01be1e",
+      "source": "product/limitations.md"
+    },
+    {
+      "path": "knowledge/product/overview.md",
+      "sha256": "67f285f32fd2da5b392a95f87d4b49ee869b475a8be916b59c9486a03fdb92b6",
+      "source": "product/overview.md"
+    },
+    {
+      "path": "knowledge/safety/medical-disclaimer.md",
+      "sha256": "8fd5a0cb72d95be315231926259f2117b85eb18181634f4a9d76091d8c09a195",
+      "source": "safety/medical-disclaimer.md"
+    },
+    {
+      "path": "knowledge/safety/privacy.md",
+      "sha256": "40c8c43e4bc94bc7cea793968df81c1c34ad04ef023651f245eb4b846a976866",
+      "source": "safety/privacy.md"
+    },
+    {
+      "path": "knowledge/safety/simulation-boundaries.md",
+      "sha256": "0b5e247a9966622954a5669292840b92c436c61c8b79f9f40549f122f7dee18d",
+      "source": "safety/simulation-boundaries.md"
+    },
+    {
+      "path": "knowledge/starter/introductory-basics.md",
+      "sha256": "72a5e58a802f5b425e25f30676eddbde569f7f6d114809f4de01fa7345bd1317",
+      "source": "starter/introductory-basics.md"
+    },
+    {
+      "path": "knowledge/starter/introductory-scenarios.md",
+      "sha256": "65f7b69e55afa46a651b30bb1f980589af1b07a64a91dc8c678b4ddce9b54c6d",
+      "source": "starter/introductory-scenarios.md"
+    },
+    {
+      "path": "source-register.md",
+      "sha256": "07e3fd7256eba43f5ba89ea672ac2e09a93e2ee4e5d129165297c5af53b2b60b",
+      "source": "references/source-register.md"
+    }
+  ]
+}

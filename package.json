@@ -1,0 +1,14 @@
+{
+  "name": "gytech-patientsim-learning-assistant",
+  "version": "1.0.0",
+  "private": false,
+  "description": "GYTech PatientSim Learning Assistant — free public Starter Agent Skill for education with fictional simulation data.",
+  "author": "GYTech | Digital Services Solutions",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node tests/validate.mjs",
+    "validate": "node tests/validate.mjs"
+  }
+}
